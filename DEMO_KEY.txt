@@ -1,0 +1,11 @@
+=== C.III.N.H.C V5.0 - PUBLIC LIVE DEMO KEY ===
+DEMO_COLOR_KEY: C3NHC-V5-1508-9302-FA35-42D5-DD2D-762E-D513-C696
+
+How to test right now:
+1. Rename demo_seed.png to seed_frame.png (in a separate folder with C_III_N_H_C_V5_Decoder.exe)
+2. Run C_III_N_H_C_V5_Decoder.exe and paste the DEMO_COLOR_KEY above.
+3. Compare restored files against these exact SHA-256 hashes:
+
+  RTRJ5347.MP4 : 59d0660be98e5dece888f99cc7e46047fa9961c151ca08ee2dd943ee9984871d
+  proof_manifesto.txt : 70a3a93d083a5b7899f470c4e15984782221d785876118cc36bb9598e235cb71
+  Új szöveges dokumentum.txt : b01700c05be355f6f1137866d74cadaf0d508b21fb228d2fcb9afaaea24e3ae4
