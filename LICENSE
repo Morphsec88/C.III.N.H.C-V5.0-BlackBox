@@ -1,0 +1,17 @@
+PROPRIETARY EVALUATION & SECURITY AUDIT LICENSE
+C.III.N.H.C V5.0 - Visual Encryption & Multi-Layer Data Camouflage Engine
+Copyright (c) 2026 Morphsec88. All Rights Reserved.
+
+1. GRANT OF LIMITED LICENSE
+Morphsec88 ("Author") grants you a non-exclusive, non-transferable, revocable license to download and execute the provided binary decoder (C_III_N_H_C_V5_Decoder.exe) and analyze the encrypted visual seed (seed_frame.png) strictly for security evaluation, cryptographic auditing, and Black Box challenge purposes.
+
+2. STRICT RESTRICTIONS
+Without prior written authorization from Morphsec88, you may NOT:
+- Reverse engineer, decompile, disassemble, or attempt to extract the source code, proprietary algorithms, or visual mapping matrices from any binary component.
+- Copy, modify, distribute, sublicense, sell, or integrate any part of C.III.N.H.C V5.0 into commercial or open-source products.
+
+3. INTELLECTUAL PROPERTY
+All rights, title, and interest in and to C.III.N.H.C V5.0, including its visual encoding architecture and documentation, remain the exclusive property of Morphsec88. For commercial licensing or enterprise inquiries, contact Morphsec88 via GitHub (https://github.com).
+
+4. DISCLAIMER OF WARRANTY
+THE SOFTWARE AND CHALLENGE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL MORPHSEC88 BE LIABLE FOR ANY DAMAGES ARISING FROM THE USE OF THESE MATERIALS.

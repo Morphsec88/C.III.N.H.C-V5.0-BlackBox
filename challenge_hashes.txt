@@ -1,0 +1,10 @@
+=== C.III.N.H.C V5.0 - BLACK BOX CHALLENGE TARGET HASHES ===
+Hidden files count: 7
+
+Target #01 | Size: 2,835,553 bytes | SHA-256: 50c55fa5242af917801c18ff00f62763f1514a7437af8f5b00d5dd458bc6b413
+Target #02 | Size: 835,891 bytes | SHA-256: 31a9ee73610b90fe74267764ec359b602f0ed9f07d3bf01df6278a9aee1bc34e
+Target #03 | Size: 570,986 bytes | SHA-256: 59d0660be98e5dece888f99cc7e46047fa9961c151ca08ee2dd943ee9984871d
+Target #04 | Size: 6,555,756 bytes | SHA-256: c1ba1e7b2e9e2917b065681464fe51fc64d38ae4c987b96ae672b38ff1e1fbe4
+Target #05 | Size: 5,721,877 bytes | SHA-256: eb2ea82073a3c8346c32ba2e313824a4514d1c03b003d2fc78848fe0bdd65056
+Target #06 | Size: 2,746,065 bytes | SHA-256: 8eecedd78b285bf2366a75bc36952e78f41173cf0e8329b4cbbd51d130b25dd0
+Target #07 | Size: 255,827 bytes | SHA-256: b01700c05be355f6f1137866d74cadaf0d508b21fb228d2fcb9afaaea24e3ae4
